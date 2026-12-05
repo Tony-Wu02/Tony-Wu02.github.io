@@ -1,0 +1,33 @@
+main:
+
+  - title: Single-Beat Cuffless Blood Pressure Estimation Using Ear-PPG and ECG with a Lightweight Hybrid Learning Framework
+    authors: Kindeep K. Dhatt*, <strong>Tengyue Wu*</strong>, Hanbang Hua, Yayun Du (*Equal contribution)
+    conference_short: EMBC
+    conference: IEEE Engineering in Medicine and Biology Conference <strong>(EMBC)</strong>, 2026.
+    pdf: https://arxiv.org/pdf/2607.27076
+    arxiv: https://arxiv.org/abs/2607.27076
+    notes: Best Paper Award
+
+  - title: "ReTime-BP: Recovery-Time-Guided Cuffless Blood Pressure Estimation After Exercise"
+    authors: <strong>Tengyue Wu</strong>, Mankun Yang, Junpeng Li, Htet Htet Paing, Eric Wang, Camryn Phillips, Byounguk Kim, Patrick Gunn, Kindeep K. Dhatt, Yayun Du
+    conference_short: TBME
+    conference: Submitted to IEEE Transactions on Biomedical Engineering <strong>(TBME)</strong>, 2026.
+    others: <i>Under Review</i>
+
+  - title: "VC-DETR: A VGG-CNN-Detection Transformer Model Based Blockchain Secure Iris Detection"
+    authors: Sirui Wang, <strong>Tengyue Wu</strong>, Junhan Li, Lei Zhang
+    conference_short: DEAI
+    conference: Guangdong–Hong Kong–Macao Greater Bay Area International Conference on Digital Economy and Artificial Intelligence <strong>(DEAI)</strong>, 2024.
+    doi: https://doi.org/10.1145/3675417.3675563
+
+  - title: "RS Transformer: A Two-Stage Region Proposal Using Swin Transformer for Few-Shot Pest Detection in Automated Agricultural Monitoring Systems"
+    authors: <strong>Tengyue Wu</strong>, Liantao Shi, Lei Zhang, Xingkai Wen, Jianjun Lu, Zhengguo Li
+    conference_short: Appl. Sci.
+    conference: Applied Sciences, 13(22), 12206, 2023.
+    doi: https://doi.org/10.3390/app132212206
+
+  - title: "GPC: A Generated Dataset for the Detection of Road Potholes and Cracks"
+    authors: <strong>Tengyue Wu</strong>, Lei Zhang, Xingzhou Song, Sirui Wang, Liantao Shi
+    conference_short: ICFTIC
+    conference: International Conference on Frontiers Technology of Information and Computer <strong>(ICFTIC)</strong>, 2023.
+    doi: https://doi.org/10.1109/ICFTIC59930.2023.10456157
