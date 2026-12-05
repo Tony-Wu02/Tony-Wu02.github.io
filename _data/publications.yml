@@ -13,9 +13,10 @@ main:
     conference_short: TBME
     conference: Submitted to IEEE Transactions on Biomedical Engineering <strong>(TBME)</strong>, 2026.
     others: <i>Under Review</i>
+    image: ./assets/img/retime_bp.webp
 
   - title: "VC-DETR: A VGG-CNN-Detection Transformer Model Based Blockchain Secure Iris Detection"
-    authors: Sirui Wang, <strong>Tengyue Wu</strong>, Junhan Li, Lei Zhang
+    authors: Sirui Wang, <strong>Tengyue Wu</strong>, Xingzhou Song, Junhan Li, Lei Zhang
     conference_short: DEAI
     conference: Guangdong–Hong Kong–Macao Greater Bay Area International Conference on Digital Economy and Artificial Intelligence <strong>(DEAI)</strong>, 2024.
     doi: https://doi.org/10.1145/3675417.3675563
