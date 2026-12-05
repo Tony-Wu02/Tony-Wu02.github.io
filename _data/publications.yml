@@ -7,6 +7,7 @@ main:
     pdf: https://arxiv.org/pdf/2607.27076
     arxiv: https://arxiv.org/abs/2607.27076
     notes: Best Paper Award
+    image: ./assets/img/single_beat_bp.webp
 
   - title: "ReTime-BP: Recovery-Time-Guided Cuffless Blood Pressure Estimation After Exercise"
     authors: <strong>Tengyue Wu</strong>, Mankun Yang, Junpeng Li, Htet Htet Paing, Eric Wang, Camryn Phillips, Byounguk Kim, Patrick Gunn, Kindeep K. Dhatt, Yayun Du
